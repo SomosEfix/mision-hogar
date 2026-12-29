@@ -1,0 +1,35 @@
+name: Pruebas de privacidad
+
+# Se ejecuta en cada cambio que llega al repositorio.
+# Si una prueba de privacidad falla, el cambio queda marcado en rojo.
+on:
+  push:
+  pull_request:
+
+jobs:
+  privacidad:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Preparar el entorno temporal
+        run: supabase init
+
+      - name: Levantar una base de datos temporal
+        run: supabase start
+
+      - name: Aplicar las migraciones en orden
+        run: supabase db reset
+
+      - name: Ejecutar las pruebas de privacidad
+        run: psql "postgresql://postgres:postgres@127.0.0.1:54322/postgres" -v ON_ERROR_STOP=1 -f supabase/tests/privacidad.sql
+
+      - name: Apagar la base temporal
+        if: always()
+        run: supabase stop
