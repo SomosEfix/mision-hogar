@@ -33,3 +33,7 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Para reportar una vulnerabilidad, usa el
 ## Licencia
 
 [AGPL-3.0](LICENSE). Si usas una versión modificada para ofrecer el servicio a otras personas, debes publicar tus cambios.
+
+## Instancia oficial
+
+La garantía de privacidad descrita arriba aplica a la instancia oficial de este proyecto. Si alguien usa una copia modificada u otra instancia, las reglas de privacidad dependen de esa copia y este proyecto no las garantiza.
