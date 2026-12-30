@@ -1,0 +1,8 @@
+# Dueño de las partes sensibles del proyecto.
+# Cambios en estas rutas se revisan por el dueño antes de unirse a main.
+/supabase/migrations/ @SomosEfix
+/supabase/tests/ @SomosEfix
+/.github/ @SomosEfix
+/SECURITY.md @SomosEfix
+/README.md @SomosEfix
+/docs/decisiones/ @SomosEfix
