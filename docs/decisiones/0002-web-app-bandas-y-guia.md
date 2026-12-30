@@ -17,7 +17,7 @@ Decide: Eve (único responsable de cambios de privacidad)
 
 4. **Guía del juego.** Por defecto, un personaje de superhéroe original que da las misiones. Si la familia lo elige, el guía puede ser el avatar de papá o mamá. Ese avatar es una ilustración elegida por el adulto, nunca una foto.
 
-5. **Cosméticos con monedas.** Las monedas compran elementos para el avatar. Devolver un elemento recupera las monedas.
+5. **Cosméticos con monedas.** Las monedas compran elementos para el avatar. Las compras no se devuelven: no hay reembolso de monedas (ver decisión 0003).
 
 6. **Sin compras dentro del juego** y **sin ranking entre chicos y adultos** (regla ya vigente en el documento maestro).
 
