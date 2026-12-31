@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  background: #fff8e7;
+  color: #1b1b1b;
+}
+button:focus-visible {
+  outline: 4px solid #1b1b1b;
+  outline-offset: 2px;
+}
